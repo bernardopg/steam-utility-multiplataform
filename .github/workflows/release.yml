@@ -205,7 +205,7 @@ jobs:
           cat release_notes.md
 
       - name: Publish GitHub release
-        uses: softprops/action-gh-release@v3.0.5
+        uses: softprops/action-gh-release@v3.0.6
         with:
           files: |
             release-assets/SteamUtility-linux-x64/SteamUtility-linux-x64.zip
